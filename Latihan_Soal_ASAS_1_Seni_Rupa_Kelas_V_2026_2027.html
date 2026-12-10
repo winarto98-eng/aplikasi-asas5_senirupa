@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Latihan Soal ASAS 1 - Seni Rupa Kelas V</title>
+<style>
+  :root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --secondary: #f59e0b;
+    --accent: #0ea5e9;
+    --success: #10b981;
+    --success-bg: #d1fae5;
+    --danger: #ef4444;
+    --danger-bg: #fee2e2;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  body {
+    background: linear-gradient(135deg, #dbeafe 0%, #fef3c7 50%, #dcfce7 100%);
+    min-height: 100vh;
+    color: var(--text);
+    padding-bottom: 92px;
+  }
+  .container { max-width: 840px; margin: 0 auto; padding: 14px; }
+
+  /* Hero Card */
+  .hero-card {
+    background: linear-gradient(135deg, #1d4ed8 0%, #0ea5e9 52%, #10b981 100%);
+    color: #fff;
+    border-radius: 22px;
+    padding: 24px 18px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(29, 78, 216, 0.25);
+    margin-bottom: 18px;
+    border: 3px solid #fff;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: #facc15;
+    color: #1e293b;
+    font-weight: 800;
+    font-size: 0.76rem;
+    padding: 4px 14px;
+    border-radius: 999px;
+    letter-spacing: 0.7px;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .hero-title { font-size: 1.42rem; font-weight: 900; line-height: 1.25; letter-spacing: 0.5px; text-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+  .hero-sub { font-size: 1.06rem; font-weight: 800; margin-top: 8px; color: #fef08a; }
+  .hero-year { font-size: 0.9rem; margin-top: 4px; opacity: 0.96; font-weight: 600; }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    border: 2px solid #bfdbfe;
+    margin-bottom: 16px;
+  }
+
+  /* Login Form */
+  .form-group { margin-bottom: 16px; }
+  .form-label { display: block; font-weight: 700; margin-bottom: 6px; color: #334155; font-size: 0.98rem; }
+  .form-input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 2px solid #cbd5e1;
+    border-radius: 14px;
+    font-size: 1rem;
+    transition: all 0.2s;
+    background: #f8fafc;
+  }
+  .form-input:focus { outline: none; border-color: var(--primary); background: #fff; box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15); }
+  .info-pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 16px 0; }
+  .pill { background: #eff6ff; border: 1.5px solid #93c5fd; color: #1e40af; padding: 6px 12px; border-radius: 12px; font-size: 0.84rem; font-weight: 700; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: none; border-radius: 14px; padding: 13px 18px;
+    font-size: 0.98rem; font-weight: 800; cursor: pointer;
+    transition: transform 0.12s, box-shadow 0.12s, background 0.2s;
+    user-select: none;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary { background: linear-gradient(135deg, #1d4ed8, #0ea5e9); color: #fff; box-shadow: 0 4px 12px rgba(29,78,216,0.3); width: 100%; font-size: 1.06rem; }
+  .btn-success { background: linear-gradient(135deg, #059669, #10b981); color: #fff; box-shadow: 0 4px 12px rgba(16,185,129,0.3); }
+  .btn-warning { background: linear-gradient(135deg, #f59e0b, #f97316); color: #fff; box-shadow: 0 4px 12px rgba(245,158,11,0.3); }
+  .btn-danger { background: linear-gradient(135deg, #dc2626, #ef4444); color: #fff; box-shadow: 0 4px 12px rgba(239,68,68,0.3); }
+  .btn-print { background: linear-gradient(135deg, #0369a1, #0284c7); color: #fff; box-shadow: 0 4px 12px rgba(2,132,199,0.3); }
+  .btn-outline { background: #fff; color: #334155; border: 2px solid #cbd5e1; }
+  .btn-sm { padding: 8px 13px; font-size: 0.86rem; border-radius: 10px; }
+
+  /* Sticky Top Bar */
+  .top-bar {
+    position: sticky; top: 8px; z-index: 40;
+    background: rgba(255,255,255,0.96); backdrop-filter: blur(8px);
+    border-radius: 16px; padding: 10px 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); border: 2px solid #bfdbfe;
+    margin-bottom: 14px;
+  }
+  .timer-box {
+    background: #fef3c7; color: #b45309; border: 2px solid #fcd34d;
+    padding: 6px 12px; border-radius: 12px; font-weight: 900; font-size: 0.96rem;
+    display: flex; align-items: center; gap: 5px; font-variant-numeric: tabular-nums;
+  }
+  .timer-box.urgent { background: #fee2e2; color: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity: 0.7; } }
+
+  /* Question Meta */
+  .q-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 2px dashed #e2e8f0; }
+  .q-num-badge { background: #1d4ed8; color: #fff; font-weight: 800; padding: 5px 14px; border-radius: 999px; font-size: 0.94rem; }
+  .q-type-badge { background: #fef3c7; color: #92400e; font-weight: 700; padding: 4px 12px; border-radius: 999px; font-size: 0.82rem; border: 1px solid #fcd34d; }
+  .q-cog-badge { background: #e0f2fe; color: #0369a1; font-weight: 800; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; }
+
+  /* Stimulus SVG & Tables */
+  .stimulus-box {
+    background: #f8fafc; border: 2px solid #cbd5e1; border-radius: 16px;
+    padding: 13px; margin-bottom: 14px; text-align: center;
+  }
+  .reading-box {
+    background: #eff6ff; border-left: 5px solid #2563eb; border-radius: 12px;
+    padding: 12px 14px; margin-bottom: 14px; font-size: 0.97rem; line-height: 1.62; color: #1e293b;
+  }
+  .q-table {
+    width: 100%; border-collapse: collapse; margin: 10px 0 14px; font-size: 0.9rem;
+    background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    text-align: left;
+  }
+  .q-table th { background: #1d4ed8; color: #fff; padding: 8px 10px; font-weight: 800; }
+  .q-table td { padding: 8px 10px; border-bottom: 1px solid #e2e8f0; font-weight: 600; color: #1e293b; }
+  .q-table tr:nth-child(even) td { background: #eff6ff; }
+
+  .q-text { font-size: 1.05rem; line-height: 1.66; color: #0f172a; font-weight: 600; margin-bottom: 14px; }
+
+  /* Options PG & Multi-Select */
+  .options-list { display: flex; flex-direction: column; gap: 10px; }
+  .option-item {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 13px 15px; border: 2px solid #cbd5e1; border-radius: 15px;
+    background: #fff; cursor: pointer; transition: all 0.15s;
+  }
+  .option-item:hover { border-color: #2563eb; background: #eff6ff; }
+  .option-item.selected { border-color: #1d4ed8; background: #dbeafe; box-shadow: 0 3px 10px rgba(29,78,216,0.12); }
+  .option-item.correct-opt { border-color: #10b981 !important; background: #d1fae5 !important; }
+  .option-item.wrong-opt { border-color: #ef4444 !important; background: #fee2e2 !important; }
+  .opt-marker {
+    min-width: 34px; height: 34px; border-radius: 10px;
+    background: #f1f5f9; color: #334155; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; font-size: 0.98rem;
+    border: 1.5px solid #cbd5e1;
+  }
+  .option-item.selected .opt-marker { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+  .opt-label-text { font-size: 0.99rem; line-height: 1.55; font-weight: 600; padding-top: 3px; flex: 1; }
+
+  /* Text Inputs for Isian / Uraian */
+  .input-boxes-wrap { display: flex; flex-direction: column; gap: 12px; }
+  .sub-input-group { background: #f8fafc; padding: 12px; border-radius: 14px; border: 1.5px solid #cbd5e1; }
+  .sub-input-label { font-size: 0.92rem; font-weight: 700; color: #1e40af; margin-bottom: 6px; display: block; }
+  .answer-input, .answer-textarea {
+    width: 100%; padding: 11px 14px; border: 2px solid #94a3b8; border-radius: 12px;
+    font-size: 1rem; font-weight: 600; background: #fff;
+  }
+  .answer-textarea { min-height: 76px; resize: vertical; line-height: 1.5; }
+  .answer-input:focus, .answer-textarea:focus { outline: none; border-color: #1d4ed8; box-shadow: 0 0 0 3px rgba(29,78,216,0.18); }
+
+  /* Feedback Box */
+  .feedback-box {
+    margin-top: 16px; border-radius: 16px; padding: 15px 16px;
+    border-width: 2.5px; border-style: solid; animation: fadeIn 0.25s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .feedback-correct { background: var(--success-bg); border-color: var(--success); color: #065f46; }
+  .feedback-wrong { background: var(--danger-bg); border-color: var(--danger); color: #991b1b; }
+  .feedback-title { font-size: 1.1rem; font-weight: 900; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+  .feedback-exp { font-size: 0.95rem; line-height: 1.62; color: #1e293b; background: rgba(255,255,255,0.92); padding: 11px 13px; border-radius: 10px; margin-top: 6px; }
+
+  /* Bottom Navigation */
+  .bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+    background: #ffffff; border-top: 2px solid #e2e8f0;
+    padding: 10px 14px; box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  }
+  .bottom-nav-inner { max-width: 840px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+
+  /* Map Grid */
+  .map-grid {
+    display: grid; grid-template-columns: repeat(9, 1fr); gap: 6px; margin-top: 10px;
+  }
+  @media (max-width: 540px) { .map-grid { grid-template-columns: repeat(5, 1fr); } }
+  .map-btn {
+    aspect-ratio: 1; border-radius: 10px; border: 2px solid #cbd5e1;
+    background: #fff; font-weight: 800; font-size: 0.86rem; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; color: #334155;
+  }
+  .map-btn.active { border-color: #1d4ed8; box-shadow: 0 0 0 3px rgba(29,78,216,0.25); }
+  .map-btn.answered-correct { background: #10b981; color: #fff; border-color: #059669; }
+  .map-btn.answered-wrong { background: #ef4444; color: #fff; border-color: #dc2626; }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(15, 23, 42, 0.65);
+    display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px;
+  }
+  .modal-backdrop.show { display: flex; }
+  .modal-box {
+    background: #fff; border-radius: 22px; max-width: 420px; width: 100%;
+    padding: 24px 20px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    border: 3px solid #bfdbfe;
+  }
+  .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+
+  /* Result Screen */
+  .score-circle {
+    width: 142px; height: 142px; border-radius: 50%;
+    background: linear-gradient(135deg, #1d4ed8, #0ea5e9);
+    color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    margin: 14px auto; border: 6px solid #facc15; box-shadow: 0 10px 25px rgba(29,78,216,0.3);
+  }
+  .score-val { font-size: 2.5rem; font-weight: 900; line-height: 1; }
+  .score-lbl { font-size: 0.85rem; font-weight: 700; opacity: 0.92; margin-top: 4px; }
+  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0; }
+  .stat-box { padding: 14px; border-radius: 16px; text-align: center; font-weight: 800; }
+  .stat-correct { background: #d1fae5; color: #065f46; border: 2px solid #6ee7b7; }
+  .stat-wrong { background: #fee2e2; color: #991b1b; border: 2px solid #fca5a5; }
+
+  .print-only-header { display: none; }
+
+  @media print {
+    @page { size: A4 portrait; margin: 14mm 14mm 16mm 14mm; }
+    body {
+      background: #ffffff !important;
+      padding-bottom: 0 !important;
+      color: #0f172a !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+    .hero-card, #screen-start, #screen-exam, #bottom-nav, #confirm-modal, .no-print {
+      display: none !important;
+    }
+    #screen-result {
+      display: block !important;
+      box-shadow: none !important;
+      border: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+    .print-only-header {
+      display: block !important;
+      border: 2px solid #1e293b;
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      background: #f8fafc !important;
+    }
+    .print-only-header h1 {
+      font-size: 14pt;
+      font-weight: 900;
+      text-align: center;
+      color: #0f172a;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+    .print-only-header .sub {
+      font-size: 10.5pt;
+      font-weight: 700;
+      text-align: center;
+      color: #334155;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid #cbd5e1;
+    }
+    .print-meta-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10pt;
+    }
+    .print-meta-table td {
+      padding: 3px 6px;
+      font-weight: 700;
+    }
+    .score-circle {
+      width: 96px !important;
+      height: 96px !important;
+      margin: 8px auto !important;
+      border-width: 4px !important;
+      box-shadow: none !important;
+    }
+    .score-val { font-size: 1.8rem !important; }
+    .stat-grid { margin: 10px 0 !important; gap: 8px !important; }
+    .stat-box { padding: 8px !important; border-radius: 10px !important; }
+    #full-review-container {
+      display: block !important;
+      border-top: 2px solid #94a3b8 !important;
+      margin-top: 12px !important;
+      padding-top: 12px !important;
+    }
+    .review-item-card {
+      break-inside: avoid;
+      page-break-inside: avoid;
+      margin-bottom: 10px !important;
+      padding: 10px 12px !important;
+    }
+    .stimulus-box svg { max-width: 220px !important; height: auto !important; }
+  }
+
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- HERO HEADER -->
+  <div class="hero-card">
+    <div class="hero-badge">ASESMEN SUMATIF AKHIR SEMESTER 1 • KURIKULUM MERDEKA</div>
+    <div class="hero-title">
+      APLIKASI SEDERHANA<br>
+      LATIHAN SOAL ASAS 1<br>
+      SEKOLAH DASAR
+    </div>
+    <div class="hero-sub">Mata Pelajaran : Seni Rupa • Kelas : V / I</div>
+    <div class="hero-year">Tahun Ajaran 2026/2027</div>
+  </div>
+
+  <!-- SCREEN 1: IDENTITAS -->
+  <div id="screen-start" class="card">
+    <h2 style="text-align:center; color:#1d4ed8; margin-bottom:6px; font-size:1.25rem;">Data Peserta Latihan</h2>
+    <p style="text-align:center; color:#64748b; font-size:0.92rem; margin-bottom:16px;">Isi nama lengkap dan kelasmu sebelum memulai latihan soal.</p>
+
+    <div class="info-pills">
+      <span class="pill">🎨 45 Soal (20 PG, 20 Isian, 5 Uraian)</span>
+      <span class="pill">⏱️ Waktu 120 Menit (02:00:00)</span>
+      <span class="pill">🖼️ Unsur, Ritme, Proporsi & Komposisi</span>
+      <span class="pill">🔊 Efek Suara Otomatis</span>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="input-nama">Nama Lengkap :</label>
+      <input type="text" id="input-nama" class="form-input" placeholder="Ketik nama lengkapmu di sini..." autocomplete="off">
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="input-kelas">Kelas :</label>
+      <input type="text" id="input-kelas" class="form-input" value="V" placeholder="Contoh: VA / VB / V" autocomplete="off">
+    </div>
+    <p id="start-error" style="color:#dc2626; font-weight:700; font-size:0.9rem; margin-bottom:12px; display:none;">⚠️ Harap isi Nama Lengkap dan Kelas terlebih dahulu!</p>
+    <button class="btn btn-primary" onclick="startQuiz()">🚀 Mulai Mengerjakan Soal</button>
+  </div>
+
+  <!-- SCREEN 2: EXAM -->
+  <div id="screen-exam" class="hidden">
+    <div class="top-bar">
+      <div>
+        <div id="disp-student" style="font-weight:800; font-size:0.9rem; color:#0f172a;">Siswa</div>
+        <div id="disp-progress" style="font-size:0.8rem; color:#64748b; font-weight:700;">Terjawab: 0 / 45</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:6px;">
+        <button class="btn btn-outline btn-sm" onclick="toggleMap()">🗺️ Peta Soal</button>
+        <div id="timer-display" class="timer-box">⏱️ 02:00:00</div>
+      </div>
+    </div>
+
+    <!-- Collapsible Question Map -->
+    <div id="question-map-card" class="card hidden" style="padding:14px;">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong style="color:#1d4ed8; font-size:0.95rem;">Peta Nomor Soal (1 – 45)</strong>
+        <button class="btn btn-sm btn-outline" onclick="toggleMap()">Tutup ✕</button>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; font-size:0.78rem; margin-top:6px; font-weight:700;">
+        <span style="color:#059669;">■ Benar</span>
+        <span style="color:#dc2626;">■ Salah</span>
+        <span style="color:#64748b;">□ Belum Dijawab</span>
+      </div>
+      <div id="map-grid" class="map-grid"></div>
+    </div>
+
+    <!-- Question Container -->
+    <div id="question-card" class="card"></div>
+  </div>
+
+  <!-- SCREEN 3: RESULT -->
+  <div id="screen-result" class="card hidden">
+    <!-- Kop Cetak Khusus PDF -->
+    <div class="print-only-header">
+      <h1>LAPORAN HASIL LATIHAN SOAL ASAS 1 SEKOLAH DASAR</h1>
+      <div class="sub">Mata Pelajaran: Seni Rupa • Kelas: V / I • Tahun Ajaran 2026/2027</div>
+      <table class="print-meta-table">
+        <tr>
+          <td style="width:18%;">Nama Siswa</td>
+          <td style="width:37%;" id="print-nama">: -</td>
+          <td style="width:20%;">Tanggal Selesai</td>
+          <td style="width:25%;" id="print-tanggal">: -</td>
+        </tr>
+        <tr>
+          <td>Kelas</td>
+          <td id="print-kelas">: -</td>
+          <td>Durasi Pengerjaan</td>
+          <td id="print-durasi">: -</td>
+        </tr>
+      </table>
+    </div>
+
+    <h2 class="no-print" style="text-align:center; color:#1d4ed8; font-size:1.35rem;">🏆 Hasil Latihan ASAS 1 Seni Rupa</h2>
+    <p id="res-identity" class="no-print" style="text-align:center; font-weight:700; color:#475569; margin-top:4px;"></p>
+
+    <div class="score-circle">
+      <div class="score-val" id="res-score">0</div>
+      <div class="score-lbl">NILAI AKHIR</div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-box stat-correct">
+        <div style="font-size:1.6rem;" id="res-correct">0</div>
+        <div>Jawaban Benar</div>
+      </div>
+      <div class="stat-box stat-wrong">
+        <div style="font-size:1.6rem;" id="res-wrong">0</div>
+        <div>Jawaban Salah</div>
+      </div>
+    </div>
+
+    <div class="no-print" style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
+      <button class="btn btn-print" onclick="printResultPDF()">🖨️ PRINT PDF</button>
+      <button class="btn btn-primary" onclick="toggleFullReview()">📖 Lihat Pembahasan Lengkap Seluruh Soal</button>
+      <button class="btn btn-outline" onclick="location.reload()">🔄 Ulangi Latihan Dari Awal</button>
+    </div>
+
+    <div id="full-review-container" class="hidden" style="margin-top:20px; border-top:2px dashed #cbd5e1; padding-top:16px;"></div>
+  </div>
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+<div id="bottom-nav" class="bottom-nav hidden">
+  <div class="bottom-nav-inner">
+    <button id="btn-prev" class="btn btn-outline" onclick="prevQuestion()">⬅️ Sebelumnya</button>
+    <button id="btn-finish" class="btn btn-danger" onclick="openConfirmModal()">🏁 Selesai</button>
+    <button id="btn-next" class="btn btn-primary" onclick="nextQuestion()">Berikutnya ➡️</button>
+  </div>
+</div>
+
+<!-- CONFIRMATION MODAL -->
+<div id="confirm-modal" class="modal-backdrop">
+  <div class="modal-box">
+    <div style="font-size:2.6rem; margin-bottom:8px;">🤔</div>
+    <h3 style="color:#0f172a; font-size:1.15rem; line-height:1.4;">Apakah anda yakin akan mengumpulkan jawaban?</h3>
+    <p id="modal-unanswered-info" style="color:#64748b; font-size:0.9rem; margin-top:8px;"></p>
+    <div class="modal-actions">
+      <button class="btn btn-warning" onclick="closeConfirmModal()">Teliti Jawaban Lagi</button>
+      <button class="btn btn-success" onclick="submitQuiz()">Yakin</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// Web Audio API Synthesizer (Tanpa file eksternal)
+const AudioCtx = window.AudioContext || window.webkitAudioContext;
+let audioCtx = null;
+function playSound(isCorrect) {
+  try {
+    if (!audioCtx) audioCtx = new AudioCtx();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    const now = audioCtx.currentTime;
+    if (isCorrect) {
+      [523.25, 659.25, 783.99, 1046.50].forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+        gain.gain.setValueAtTime(0.22, now + idx * 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.28);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(now + idx * 0.08); osc.stop(now + idx * 0.08 + 0.29);
+      });
+    } else {
+      [300, 220].forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(freq, now + idx * 0.16);
+        gain.gain.setValueAtTime(0.18, now + idx * 0.16);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.16 + 0.28);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(now + idx * 0.16); osc.stop(now + idx * 0.16 + 0.29);
+      });
+    }
+  } catch (e) {}
+}
+
+// 45 Soal Presisi Sesuai Kisi-Kisi ASAS 1 Seni Rupa Kelas V (TA 2026/2027)
+const questions = [
+  // ==================== PILIHAN GANDA & PGK (NO. 1 - 20) ====================
+  {
+    num: 1, type: 'PG', cognitive: 'L1', topic: 'Unsur Seni Rupa',
+    reading: `<b>Empat Pernyataan Unsur Seni Rupa:</b><br>
+      1. Titik merupakan unsur seni rupa paling dasar yang dapat memanjang menjadi garis.<br>
+      2. Garis adalah goresan memanjang yang menghubungkan dua titik dengan berbagai arah.<br>
+      3. Bidang merupakan unsur seni rupa dua dimensi yang dibatasi oleh garis atau warna.<br>
+      4. Tekstur adalah jarak antarbangunan di peta kota yang tidak ada hubungannya dengan permukaan benda.`,
+    text: `Berdasarkan 4 pernyataan di atas, manakah <b>3 pernyataan yang benar</b> mengenai karakteristik dan contoh unsur seni rupa?`,
+    options: [
+      `Pernyataan 1, 2, dan 3`,
+      `Pernyataan 1, 2, dan 4`,
+      `Pernyataan 1, 3, dan 4`,
+      `Pernyataan 2, 3, dan 4`
+    ],
+    answer: 0,
+    explanation: `Pernyataan 1, 2, dan 3 benar tentang unsur titik, garis, dan bidang. Pernyataan 4 keliru karena tekstur berkaitan dengan nilai raba/permukaan benda.`
+  },
+  {
+    num: 2, type: 'PG', cognitive: 'L2', topic: 'Unsur Seni Rupa',
+    reading: `<b>Tiga Pernyataan Penerapan Unsur:</b><br>
+      • <i>Pernyataan A:</i> Garis lengkung berulang dapat memberi kesan lembut atau mengalir pada gambar ombak.<br>
+      • <i>Pernyataan B:</i> Warna primer terdiri atas merah, kuning, dan biru yang tidak berasal dari campuran warna lain.<br>
+      • <i>Pernyataan C:</i> Bidang geometris selalu sama dengan warna gelap terang yang disebut gradasi.`,
+    text: `Analisis dan bedakan penerapan unsur seni rupa pada pernyataan di atas! Manakah pasangan yang tepat?`,
+    options: [
+      `Pernyataan A dan B benar, sedangkan Pernyataan C kurang tepat`,
+      `Pernyataan A dan C benar, sedangkan Pernyataan B salah`,
+      `Pernyataan B dan C benar, sedangkan Pernyataan A salah`,
+      `Semua pernyataan benar`
+    ],
+    answer: 0,
+    explanation: `Garis lengkung memberi kesan mengalir (A benar) dan warna primer adalah merah, kuning, biru (B benar). Bidang geometris berbeda dengan gradasi warna (C kurang tepat).`
+  },
+  {
+    num: 3, type: 'PG', cognitive: 'L2', topic: 'Unsur Seni Rupa',
+    tableData: {
+      headers: ['Objek Visual', 'Unsur Seni Rupa Dominan'],
+      rows: [
+        ['1. Kulit buah durian', 'Tekstur kasar dan tajam'],
+        ['2. Bola sepak', 'Bentuk bulat (3 dimensi) dan garis lengkung'],
+        ['3. Pelangi setelah hujan', 'Perpaduan warna dan lengkungan garis']
+      ]
+    },
+    text: `Perhatikan tabel pasangan 3 objek visual di atas! Analisis unsur seni rupa pada objek visual tersebut dan pilih simpulan yang tepat:`,
+    options: [
+      `Ketiga pasangan pada tabel menunjukkan unsur seni rupa yang sesuai dengan objek visualnya`,
+      `Kulit durian hanya memiliki unsur warna tanpa tekstur`,
+      `Bola sepak termasuk karya dua dimensi datar`,
+      `Pelangi tidak memiliki unsur warna`
+    ],
+    answer: 0,
+    explanation: `Kulit durian bertekstur kasar/tajam, bola berbentuk bulat dengan garis lengkung, dan pelangi menampilkan warna serta garis lengkung.`
+  },
+  {
+    num: 4, type: 'PG', cognitive: 'L1', topic: 'Prinsip Seni Rupa',
+    text: `Perhatikan empat pernyataan berikut tentang prinsip seni rupa:<br>
+      1) Keseimbangan (<i>balance</i>) mengatur agar bagian-bagian karya tampak stabil atau tidak berat sebelah.<br>
+      2) Ritme (<i>rhytm</i>) adalah pengulangan satu atau lebih unsur secara teratur atau bervariasi.<br>
+      3) Proporsi berkaitan dengan perbandingan ukuran bagian dengan keseluruhan objek.<br>
+      4) Komposisi berarti menghapus semua warna agar gambar terlihat kosong.<br>
+      Manakah kelompok pernyataan yang paling tepat menjelaskan prinsip seni rupa?`,
+    options: [
+      `Pernyataan 1, 2, dan 3`,
+      `Pernyataan 1, 3, dan 4`,
+      `Pernyataan 2 dan 4 saja`,
+      `Pernyataan 4 saja`
+    ],
+    answer: 0,
+    explanation: `Keseimbangan, ritme, dan proporsi adalah prinsip seni rupa yang benar pada pernyataan 1, 2, dan 3.`
+  },
+  {
+    num: 5, type: 'PG', cognitive: 'L2', topic: 'Prinsip Seni Rupa',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="240" height="115" viewBox="0 0 240 115">
+          <rect x="15" y="12" width="210" height="88" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+          <circle cx="55" cy="36" r="14" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+          <path d="M 15 84 Q 70 55 125 84 T 225 84 L 225 100 L 15 100 Z" fill="#22c55e"/>
+          <polygon points="155,46 125,84 185,84" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+          <text x="120" y="111" font-size="10" font-weight="bold" text-anchor="middle" fill="#1e293b">Ilustrasi Lukisan Pemandangan</text>
+        </svg>
+      </div>`,
+    text: `Amati ilustrasi gambar lukisan di atas! Prinsip seni rupa apa yang tampak pada penataan matahari di sudut kiri atas, gunung di tengah, dan perbukitan di bagian bawah?`,
+    options: [
+      `Keseimbangan (balance) dan kesatuan (unity) unsur dalam bidang gambar`,
+      `Ketidakseimbangan total yang merusak bentuk`,
+      `Menghilangkan semua unsur garis dan bidang`,
+      `Menggambar tanpa batas ukuran bidang`
+    ],
+    answer: 0,
+    explanation: `Penempatan matahari, gunung, dan bukit pada lukisan tersebut menunjukkan prinsip keseimbangan dan kesatuan unsur dalam bidang gambar.`
+  },
+  {
+    num: 6, type: 'PG', cognitive: 'L2', topic: 'Unsur Seni Rupa',
+    reading: `<b>Teks Ilustrasi Gambar:</b><br>
+      Dito ingin menggambar vas bunga berisi tangkai dan daun di meja belajar. Ia menyiapkan kertas, pensil, dan krayon, lalu mulai membuat sketsa tipis bentuk dasar sebelum menebalkan dan mewarnai.`,
+    text: `Berdasarkan teks ilustrasi di atas, urutan langkah menggambar yang tepat adalah ....`,
+    options: [
+      `Menyiapkan alat/bahan → membuat sketsa tipis bentuk dasar → menebalkan garis & mewarnai`,
+      `Langsung mewarnai gelap → menggunting kertas → baru membuat sketsa`,
+      `Menghapus seluruh gambar sebelum memulai → mewarnai tanpa sketsa`,
+      `Mewarnai latar belakang dulu lalu membuang sketsa objek`
+    ],
+    answer: 0,
+    explanation: `Langkah menggambar yang runtut dimulai dari menyiapkan alat/bahan, membuat sketsa tipis bentuk dasar, lalu menyempurnakan garis dan pewarnaan.`
+  },
+  {
+    num: 7, type: 'PG', cognitive: 'L1', topic: 'Prinsip Seni Rupa',
+    text: `Dalam seni rupa, <b>ritme (irama)</b> dapat dipahami sebagai ....`,
+    options: [
+      `Pengulangan satu atau beberapa unsur seni rupa secara teratur, mengalir, atau bervariasi`,
+      `Penggunaan satu warna saja tanpa bentuk apa pun`,
+      `Merobek kertas gambar menjadi potongan kecil`,
+      `Menghitung jumlah halaman buku tulis`
+    ],
+    answer: 0,
+    explanation: `Ritme dalam seni rupa adalah pengulangan unsur (garis, warna, bentuk, atau bidang) secara teratur atau bervariasi.`
+  },
+  {
+    num: 8, type: 'PG', cognitive: 'L3', topic: 'Jenis ritme',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="260" height="105" viewBox="0 0 260 105">
+          <!-- Objek 1: Repetitif -->
+          <rect x="12" y="16" width="72" height="62" rx="8" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5"/>
+          <circle cx="28" cy="47" r="7" fill="#3b82f6"/>
+          <circle cx="48" cy="47" r="7" fill="#3b82f6"/>
+          <circle cx="68" cy="47" r="7" fill="#3b82f6"/>
+          <text x="48" y="92" font-size="9" font-weight="bold" text-anchor="middle" fill="#1e293b">1. Repetitif</text>
+          <!-- Objek 2: Progresif/Gradasi -->
+          <rect x="94" y="16" width="72" height="62" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+          <circle cx="108" cy="47" r="4" fill="#10b981"/>
+          <circle cx="128" cy="47" r="8" fill="#10b981"/>
+          <circle cx="150" cy="47" r="12" fill="#10b981"/>
+          <text x="130" y="92" font-size="9" font-weight="bold" text-anchor="middle" fill="#1e293b">2. Progresif</text>
+          <!-- Objek 3: Alternatif -->
+          <rect x="176" y="16" width="72" height="62" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+          <circle cx="192" cy="47" r="6" fill="#ef4444"/>
+          <rect x="206" y="41" width="12" height="12" fill="#f59e0b"/>
+          <circle cx="234" cy="47" r="6" fill="#ef4444"/>
+          <text x="212" y="92" font-size="9" font-weight="bold" text-anchor="middle" fill="#1e293b">3. Alternatif</text>
+        </svg>
+      </div>`,
+    tableData: {
+      headers: ['Gambar', 'Jenis Ritme', 'Ciri Visual'],
+      rows: [
+        ['1', 'Repetitif', 'Unsur sama persis berulang teratur'],
+        ['2', 'Progresif', 'Ukuran unsur membesar/mengecil bertahap'],
+        ['3', 'Alternatif', 'Unsur berselang-seling (lingkaran-persegi)']
+      ]
+    },
+    text: `Analisis 3 gambar objek visual dan tabel jenis ritmenya di atas! Pasangan manakah yang paling tepat?`,
+    options: [
+      `Semua pasangan (1 Repetitif, 2 Progresif, 3 Alternatif) tepat sesuai ciri visualnya`,
+      `Gambar 1 adalah ritme progresif dan Gambar 2 repetitif`,
+      `Gambar 3 menunjukkan pola acak tanpa keteraturan`,
+      `Gambar 2 menunjukkan bentuk yang makin mengecil saja`
+    ],
+    answer: 0,
+    explanation: `Gambar 1 memperlihatkan pengulangan sama (repetitif), Gambar 2 ukuran membesar bertahap (progresif), dan Gambar 3 berselang-seling (alternatif).`
+  },
+  {
+    num: 9, type: 'PG', cognitive: 'L2', topic: 'Prinsip Ritme',
+    text: `Sinta menggambar deretan pola daun dan gelombang air yang berulang secara teratur pada hiasan bingkai bukunya. Manfaat menerapkan prinsip ritme pada gambar tersebut adalah ....`,
+    options: [
+      `Membuat tampilan gambar lebih teratur, berirama, dan menarik dipandang`,
+      `Menjadikan warna gambar hilang seluruhnya`,
+      `Membuat kertas gambar cepat sobek`,
+      `Menghilangkan bentuk objek utama`
+    ],
+    answer: 0,
+    explanation: `Penerapan ritme membantu menciptakan kesan teratur, berirama, dan estetis pada karya seni rupa.`
+  },
+  {
+    num: 10, type: 'PG', cognitive: 'L2', topic: 'Teknik Menggambar Ritme',
+    text: `Raka ingin menggambar motif hias pagar kayu dan susunan batu bata dengan jarak yang sama. Teknik menggambar yang paling tepat dilakukan Raka adalah ....`,
+    options: [
+      `Mengukur atau menandai jarak pola terlebih dahulu lalu mengulang bentuk secara konsisten`,
+      `Mencoret kertas secara acak tanpa melihat bentuk`,
+      `Menumpuk seluruh gambar di satu sudut kecil saja`,
+      `Menggambar tanpa memperhatikan ukuran`
+    ],
+    answer: 0,
+    explanation: `Menentukan jarak/acuan dan mengulang bentuk secara konsisten menghasilkan ritme yang rapi dan terukur.`
+  },
+  {
+    num: 11, type: 'PG', cognitive: 'L2', topic: 'Teknik Menggambar Ritme',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="260" height="100" viewBox="0 0 260 100">
+          <path d="M 15 55 Q 35 25 55 55 T 95 55" fill="none" stroke="#2563eb" stroke-width="3"/>
+          <line x1="115" y1="25" x2="115" y2="75" stroke="#059669" stroke-width="3"/>
+          <line x1="130" y1="25" x2="130" y2="75" stroke="#059669" stroke-width="3"/>
+          <line x1="145" y1="25" x2="145" y2="75" stroke="#059669" stroke-width="3"/>
+          <polygon points="185,35 198,65 172,65" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
+          <polygon points="220,35 233,65 207,65" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
+          <text x="130" y="92" font-size="9" font-weight="bold" text-anchor="middle" fill="#1e293b">Ragam Pola Ritme Garis & Bidang</text>
+        </svg>
+      </div>`,
+    tableData: {
+      headers: ['Ragam Visual', 'Penerapan Prinsip Ritme'],
+      rows: [
+        ['Gelombang lengkung', 'Pengulangan garis lengkung berkesinambungan'],
+        ['Deretan garis vertikal', 'Pengulangan garis tegak sejajar berjarak'],
+        ['Deretan segitiga', 'Pengulangan bidang segitiga seragam']
+      ]
+    },
+    text: `Berdasarkan 3 ragam gambar ritme visual dan tabel di atas, bagaimana prinsip ritme diterapkan pada ketiga gambar tersebut?`,
+    options: [
+      `Dengan mengulang unsur garis dan bidang secara teratur pada setiap pola`,
+      `Dengan menghilangkan garis dan mengganti dengan tulisan saja`,
+      `Dengan menggambar hanya satu titik di tengah`,
+      `Dengan membuat pola yang tidak berjarak sama sekali`
+    ],
+    answer: 0,
+    explanation: `Ketiga ragam visual menerapkan prinsip ritme melalui pengulangan unsur garis lengkung, garis vertikal, dan bidang segitiga secara teratur.`
+  },
+  {
+    num: 12, type: 'PG', cognitive: 'L3', topic: 'Jenis Ritme',
+    reading: `<b>Deskripsi Dua Karya Gambar:</b><br>
+      • <i>Karya 1:</i> Deretan lingkaran kecil, sedang, lalu besar yang tersusun makin melebar ke kanan.<br>
+      • <i>Karya 2:</i> Susunan bintang dan bulan sabit yang muncul bergantian secara teratur.`,
+    text: `Berdasarkan deskripsi kedua karya di atas, simpulan jenis ritme yang diterapkan secara berurutan adalah ....`,
+    options: [
+      `Karya 1 ritme progresif (bertahap membesar) dan Karya 2 ritme alternatif (bergantian)`,
+      `Karya 1 ritme alternatif dan Karya 2 ritme progresif`,
+      `Keduanya menggunakan ritme tunggal tanpa pengulangan`,
+      `Keduanya tidak memiliki unsur ritme`
+    ],
+    answer: 0,
+    explanation: `Perubahan ukuran bertahap pada Karya 1 disebut ritme progresif, sedangkan pola bergantian pada Karya 2 disebut ritme alternatif.`
+  },
+  {
+    num: 13, type: 'PG', cognitive: 'L2', topic: 'Menggambar Ritme',
+    text: `Tahapan prosedur menggambar menggunakan prinsip ritme visual yang paling tepat adalah ....`,
+    options: [
+      `Menentukan unsur/pola → membuat sketsa berulang → merapikan & mewarnai`,
+      `Mewarnai acak → membuat garis batas paling akhir → menghapus semua bentuk`,
+      `Menyalin gambar orang lain tanpa memahami pola`,
+      `Menggambar satu bentuk saja tanpa pengulangan`
+    ],
+    answer: 0,
+    explanation: `Prosedur yang tepat adalah menentukan pola, membuat sketsa berulang, lalu merapikan serta mewarnai hasil karya.`
+  },
+  {
+    num: 14, type: 'PG', cognitive: 'L2', topic: 'Proporsi dan Komposisi Seni Rupa',
+    reading: `<b>Tiga Pernyataan:</b><br>
+      1. <b>Proporsi</b> adalah perbandingan ukuran antarbagian atau bagian terhadap keseluruhan objek (misalnya ukuran kepala dan badan manusia).<br>
+      2. <b>Komposisi</b> adalah tata letak atau susunan unsur-unsur seni rupa di dalam bidang gambar.<br>
+      3. Proporsi dan komposisi sama-sama membantu karya terlihat harmonis dan terencana.`,
+    text: `Analisis dan evaluasi perbedaan antara prinsip proporsi dan komposisi berdasarkan 3 pernyataan di atas!`,
+    options: [
+      `Proporsi menekankan perbandingan ukuran, sedangkan komposisi menekankan tata letak/susunan unsur pada bidang`,
+      `Proporsi hanya mengatur warna, sedangkan komposisi mengatur ukuran kertas`,
+      `Proporsi dan komposisi memiliki arti yang persis sama tanpa perbedaan`,
+      `Komposisi hanya berlaku pada patung tiga dimensi saja`
+    ],
+    answer: 0,
+    explanation: `Proporsi fokus pada perbandingan ukuran bagian/keseluruhan, sedangkan komposisi fokus pada pengaturan tata letak unsur dalam bidang gambar.`
+  },
+  {
+    num: 15, type: 'PG', cognitive: 'L2', topic: 'Proporsi',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="210" height="110" viewBox="0 0 210 110">
+          <!-- Cangkir proporsional -->
+          <path d="M 65 35 L 135 35 L 127 84 L 73 84 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.5"/>
+          <path d="M 135 44 C 156 44, 156 72, 135 72" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+          <ellipse cx="105" cy="90" rx="46" ry="7" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+          <text x="105" y="106" font-size="10" font-weight="bold" text-anchor="middle" fill="#1e293b">Cangkir & Tatakan Proporsional</text>
+        </svg>
+      </div>`,
+    text: `Amati gambar cangkir dan tatakan di atas! Evaluasi penerapan prinsip proporsi pada gambar tersebut adalah ....`,
+    options: [
+      `Ukuran gagang, badan cangkir, dan tatakan seimbang sehingga tampak wajar`,
+      `Ukuran gagang jauh lebih besar daripada seluruh cangkir`,
+      `Tatakan jauh lebih kecil daripada mulut cangkir`,
+      `Tidak ada perbandingan ukuran antarbagian`
+    ],
+    answer: 0,
+    explanation: `Badan cangkir, gagang, dan tatakan pada gambar memiliki perbandingan ukuran yang wajar (proporsional).`
+  },
+  {
+    num: 16, type: 'PG', cognitive: 'L1', topic: 'Komposisi',
+    text: `Fungsi dasar penerapan prinsip <b>komposisi</b> dalam pembuatan karya seni rupa adalah ....`,
+    options: [
+      `Menata unsur-unsur rupa agar tersusun rapi, seimbang, dan enak dilihat`,
+      `Membuat pensil menjadi lebih panjang`,
+      `Menghilangkan semua garis tepi bidang gambar`,
+      `Mengganti fungsi kuas menjadi penggaris`
+    ],
+    answer: 0,
+    explanation: `Komposisi berfungsi menyusun atau menata unsur-unsur visual agar rapi, seimbang, dan sedap dipandang.`
+  },
+  {
+    num: 17, type: 'PG', cognitive: 'L3', topic: 'Jenis komposisi',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="250" height="105" viewBox="0 0 250 105">
+          <!-- Simetris -->
+          <rect x="15" y="16" width="95" height="66" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <line x1="62.5" y1="16" x2="62.5" y2="82" stroke="#d97706" stroke-width="1" stroke-dasharray="3 2"/>
+          <circle cx="42" cy="49" r="11" fill="#f59e0b"/>
+          <circle cx="83" cy="49" r="11" fill="#f59e0b"/>
+          <text x="62.5" y="96" font-size="9" font-weight="bold" text-anchor="middle" fill="#1e293b">Simetris</text>
+          <!-- Asimetris -->
+          <rect x="140" y="16" width="95" height="66" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+          <circle cx="168" cy="44" r="14" fill="#0ea5e9"/>
+          <circle cx="205" cy="58" r="7" fill="#38bdf8"/>
+          <circle cx="220" cy="46" r="5" fill="#7dd3fc"/>
+          <text x="187.5" y="96" font-size="9" font-weight="bold" text-anchor="middle" fill="#1e293b">Asimetris</text>
+        </svg>
+      </div>`,
+    text: `Bandingkan dua gambar di atas! Evaluasi penerapan komposisi yang tepat adalah ....`,
+    options: [
+      `Gambar kiri simetris (kiri-kanan sama) dan gambar kanan asimetris (berbeda namun tetap seimbang)`,
+      `Gambar kiri asimetris dan gambar kanan simetris`,
+      `Keduanya merupakan komposisi simetris sempurna`,
+      `Keduanya tidak memiliki keseimbangan visual`
+    ],
+    answer: 0,
+    explanation: `Gambar kiri menunjukkan komposisi simetris, sedangkan gambar kanan menunjukkan komposisi asimetris yang tetap seimbang secara visual.`
+  },
+  {
+    num: 18, type: 'PG', cognitive: 'L2', topic: 'Jenis komposisi',
+    text: `Suatu gambar menata objek-objek yang tidak sama bentuk atau ukurannya di sisi kiri dan kanan, tetapi tetap terasa seimbang dan menarik. Jenis komposisi tersebut adalah ....`,
+    options: [
+      `Komposisi asimetris`,
+      `Komposisi simetris`,
+      `Komposisi acak tak beraturan`,
+      `Komposisi garis lurus saja`
+    ],
+    answer: 0,
+    explanation: `Penataan objek yang berbeda di kedua sisi namun tetap terasa seimbang disebut <b>komposisi asimetris</b>.`
+  },
+  {
+    num: 19, type: 'PG', cognitive: 'L3', topic: 'Menentukan proporsi dalam sebuah objek',
+    reading: `<b>Naskah Cerita:</b><br>
+      Bima ingin menggambar seekor burung hantu di dahan pohon. Ia mengamati ukuran kepala, mata, sayap, dan ekor burung, lalu membuat garis bantu tinggi dan lebar sebelum menggambar detail bulunya.`,
+    text: `Berdasarkan naskah cerita di atas, urutan teknik penentuan proporsi yang tepat adalah ....`,
+    options: [
+      `Mengamati perbandingan bagian objek → membuat garis bantu ukuran → menggambar detail`,
+      `Menggambar bulu halus terlebih dahulu → baru mengukur tinggi objek`,
+      `Menggambar ekor raksasa lalu menghapus tubuh burung`,
+      `Mewarnai penuh sebelum menentukan ukuran bagian`
+    ],
+    answer: 0,
+    explanation: `Menentukan proporsi diawali dengan mengamati perbandingan bagian objek, membuat garis bantu ukuran, lalu melengkapi detail.`
+  },
+  {
+    num: 20, type: 'PG', cognitive: 'L1', topic: 'Menggambar objek dengan proporsi dan komposisi',
+    text: `Kesalahan dasar yang sering terjadi saat menggambar dengan proporsi dan komposisi pada karya dua dimensi adalah ....`,
+    options: [
+      `Membuat ukuran bagian objek terlalu tidak seimbang dan menumpuk seluruh gambar di satu pojok sempit`,
+      `Menyiapkan kertas gambar yang bersih`,
+      `Menyesuaikan ukuran objek dengan luas bidang gambar`,
+      `Mengatur jarak antarobjek agar mudah dilihat`
+    ],
+    answer: 0,
+    explanation: `Ukuran bagian objek yang tidak wajar (tidak proporsional) dan penumpukan di satu sudut (komposisi kurang tepat) merupakan kesalahan umum.`
+  },
+
+  // ==================== ISIAN SINGKAT (NO. 21 - 40) ====================
+  {
+    num: 21, type: 'Isian', cognitive: 'L1', topic: 'Unsur Seni Rupa',
+    text: `Garis yang bergerak lurus ke atas dan ke bawah memberi kesan tegak, kokoh, atau kuat. Jenis garis tersebut disebut garis .... (vertikal / tegak).`,
+    fields: [{ label: 'Jenis garis (vertikal / tegak):', accepted: ['vertikal', 'garis vertikal', 'tegak', 'garis tegak'] }],
+    explanation: `Garis yang arahnya lurus ke atas dan ke bawah disebut garis <b>vertikal</b> (tegak).`
+  },
+  {
+    num: 22, type: 'Isian', cognitive: 'L2', topic: 'Unsur Seni Rupa',
+    text: `Unsur seni rupa dua dimensi yang terbentuk dari pertemuan beberapa garis atau batas warna dan memiliki panjang serta lebar disebut .... (bidang).`,
+    fields: [{ label: 'Nama unsur seni rupa:', accepted: ['bidang', 'unsur bidang'] }],
+    explanation: `Pertemuan garis yang membentuk luasan dua dimensi disebut <b>bidang</b>.`
+  },
+  {
+    num: 23, type: 'Isian', cognitive: 'L2', topic: 'Unsur Seni Rupa',
+    text: `Warna yang dihasilkan dari pencampuran dua warna primer—seperti merah dan kuning menjadi jingga, atau biru dan kuning menjadi hijau—disebut warna .... (sekunder).`,
+    fields: [{ label: 'Tingkatan warna:', accepted: ['sekunder', 'warna sekunder'] }],
+    explanation: `Campuran dua warna primer menghasilkan warna <b>sekunder</b>.`
+  },
+  {
+    num: 24, type: 'Isian', cognitive: 'L3', topic: 'Prinsip Seni Rupa',
+    text: `Pada karya poster, agar tulisan judul, gambar utama, dan warna terlihat menyatu dan tidak bertabrakan, diperlukan penyelarasan atau .... unsur visual (keselarasan / harmoni / kesatuan).`,
+    fields: [{ label: 'Istilah penyelarasan unsur:', accepted: ['keselarasan', 'harmoni', 'kesatuan', 'harmonis'] }],
+    explanation: `Penyelarasan unsur visual agar tampak serasi disebut <b>keselarasan / harmoni / kesatuan</b>.`
+  },
+  {
+    num: 25, type: 'Isian', cognitive: 'L2', topic: 'Prinsip Seni Rupa',
+    text: `Perubahan tingkatan warna dari gelap ke terang atau dari satu warna ke warna lain secara bertahap disebut .... (gradasi).`,
+    fields: [{ label: 'Istilah pewarnaan bertingkat:', accepted: ['gradasi', 'pewarnaan gradasi'] }],
+    explanation: `Tingkatan warna yang berubah secara bertahap disebut <b>gradasi</b>.`
+  },
+  {
+    num: 26, type: 'Isian', cognitive: 'L2', topic: 'Menggambar objek visual',
+    text: `Benda yang berasal dari alam secara langsung—seperti batu, daun, kerang, atau pohon—termasuk objek visual .... (alam / benda alam).`,
+    fields: [{ label: 'Kelompok objek visual:', accepted: ['alam', 'benda alam', 'objek alam', 'alami'] }],
+    explanation: `Batu, daun, dan kerang berasal dari alam sehingga disebut objek/benda <b>alam</b>.`
+  },
+  {
+    num: 27, type: 'Isian', cognitive: 'L1', topic: 'Prinsip Ritme',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="200" height="90" viewBox="0 0 200 90">
+          <line x1="25" y1="45" x2="175" y2="45" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="50" cy="45" r="5" fill="#facc15" stroke="#1e293b" stroke-width="1.5"/>
+          <circle cx="150" cy="45" r="5" fill="#facc15" stroke="#1e293b" stroke-width="1.5"/>
+          <text x="100" y="75" font-size="11" font-weight="bold" text-anchor="middle" fill="#1e293b">Garis</text>
+        </svg>
+      </div>`,
+    text: `Perhatikan gambar di atas! Unsur seni rupa yang ditunjukkan pada gambar tersebut adalah .... (garis).`,
+    fields: [{ label: 'Nama unsur seni rupa:', accepted: ['garis', 'unsur garis'] }],
+    explanation: `Gambar di atas menunjukkan unsur <b>garis</b>.`
+  },
+  {
+    num: 28, type: 'Isian', cognitive: 'L2', topic: 'Prinsip Ritme',
+    text: `Pada karya patung/benda 3 dimensi yang memiliki pengulangan bentuk berderet, kesan visual yang muncul adalah .... (berirama / teratur / dinamis).`,
+    fields: [{ label: 'Kesan visual (berirama / teratur / dinamis):', accepted: ['berirama', 'teratur', 'dinamis', 'indah', 'harmonis'] }],
+    explanation: `Pengulangan bentuk pada objek 3D memberi kesan <b>berirama / teratur / dinamis</b>.`
+  },
+  {
+    num: 29, type: 'Isian', cognitive: 'L3', topic: 'Jenis Ritme',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="220" height="86" viewBox="0 0 220 86">
+          <rect x="35" y="42" width="14" height="14" fill="#3b82f6"/>
+          <rect x="65" y="34" width="22" height="22" fill="#2563eb"/>
+          <rect x="105" y="24" width="32" height="32" fill="#1d4ed8"/>
+          <rect x="155" y="14" width="42" height="42" fill="#1e3a8a"/>
+          <text x="110" y="76" font-size="10" font-weight="bold" text-anchor="middle" fill="#1e293b">Persegi Membesar Bertahap</text>
+        </svg>
+      </div>`,
+    text: `Amati gambar di atas! Jenis ritme berdasarkan perubahan ukuran yang membesar bertahap disebut ritme .... (progresif / gradasi).`,
+    fields: [{ label: 'Jenis ritme:', accepted: ['progresif', 'ritme progresif', 'gradasi', 'ritme gradasi'] }],
+    explanation: `Perubahan ukuran secara bertahap (makin besar) disebut ritme <b>progresif</b> (atau gradasi).`
+  },
+  {
+    num: 30, type: 'Isian', cognitive: 'L2', topic: 'Manfaat menggambar ritme',
+    text: `Salah satu manfaat menerapkan prinsip ritme pada gambar dua dimensi adalah membuat susunan gambar terlihat lebih .... (rapi / teratur / menarik / indah).`,
+    fields: [{ label: 'Manfaat visual:', accepted: ['rapi', 'teratur', 'menarik', 'indah', 'seimbang', 'harmonis'] }],
+    explanation: `Penerapan ritme membuat gambar dua dimensi tampak lebih <b>rapi / teratur / menarik</b>.`
+  },
+  {
+    num: 31, type: 'Isian', cognitive: 'L2', topic: 'Teknik Menggambar Ritme',
+    text: `Sebelum menebalkan dengan spidol atau krayon, langkah awal menggambar pola ritme yang baik adalah membuat .... terlebih dahulu (sketsa / pola dasar).`,
+    fields: [{ label: 'Langkah awal:', accepted: ['sketsa', 'pola', 'pola dasar', 'sketsa tipis'] }],
+    explanation: `Langkah awal yang tepat adalah membuat <b>sketsa / pola dasar</b> terlebih dahulu.`
+  },
+  {
+    num: 32, type: 'Isian', cognitive: 'L2', topic: 'Manfaat Ritme',
+    text: `Pengulangan motif gelombang pada gambar laut memberikan kesan gerak yang .... (mengalir / dinamis).`,
+    fields: [{ label: 'Kesan gerakan:', accepted: ['mengalir', 'dinamis', 'bergerak', 'lembut'] }],
+    explanation: `Motif gelombang berulang memberi kesan <b>mengalir / dinamis</b>.`
+  },
+  {
+    num: 33, type: 'Isian', cognitive: 'L2', topic: 'Menggambar Ritme',
+    text: `Agar jarak antarunsur pada pola ritme seragam, kita perlu menjaga .... saat mengulang bentuk (jarak / konsistensi).`,
+    fields: [{ label: 'Hal yang dijaga:', accepted: ['jarak', 'konsistensi', 'keteraturan', 'ukuran'] }],
+    explanation: `Menjaga <b>jarak</b> atau <b>konsistensi</b> membuat pengulangan bentuk terlihat teratur.`
+  },
+  {
+    num: 34, type: 'Isian', cognitive: 'L1', topic: 'Proporsi dalam seni rupa',
+    text: `Perbandingan ukuran antarbagian atau antara bagian dan keseluruhan suatu objek dalam seni rupa disebut .... (proporsi).`,
+    fields: [{ label: 'Istilah prinsip seni rupa:', accepted: ['proporsi'] }],
+    explanation: `Perbandingan ukuran antarbagian atau keseluruhan objek disebut <b>proporsi</b>.`
+  },
+  {
+    num: 35, type: 'Isian', cognitive: 'L2', topic: 'Jenis Komposisi',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="200" height="90" viewBox="0 0 200 90">
+          <line x1="100" y1="12" x2="100" y2="74" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <rect x="42" y="26" width="34" height="34" rx="5" fill="#f59e0b"/>
+          <rect x="124" y="26" width="34" height="34" rx="5" fill="#f59e0b"/>
+          <text x="100" y="84" font-size="10" font-weight="bold" text-anchor="middle" fill="#1e293b">Kiri dan Kanan Seimbang Sama</text>
+        </svg>
+      </div>`,
+    text: `Perhatikan gambar di atas! Bagian kiri dan kanan tampak sama dan seimbang. Jenis komposisi tersebut adalah komposisi .... (simetris).`,
+    fields: [{ label: 'Jenis komposisi:', accepted: ['simetris', 'komposisi simetris'] }],
+    explanation: `Susunan yang seimbang dan serupa di sisi kiri serta kanan disebut komposisi <b>simetris</b>.`
+  },
+  {
+    num: 36, type: 'Isian', cognitive: 'L2', topic: 'Jenis Komposisi',
+    text: `Karya dengan komposisi yang tertata rapi dan seimbang pada bidang gambar akan menimbulkan kesan .... (indah / rapi / harmonis / seimbang).`,
+    fields: [{ label: 'Kesan estetis:', accepted: ['indah', 'rapi', 'harmonis', 'seimbang', 'menarik'] }],
+    explanation: `Komposisi yang baik menimbulkan kesan estetis yang <b>indah / rapi / harmonis / seimbang</b>.`
+  },
+  {
+    num: 37, type: 'Isian', cognitive: 'L3', topic: 'Jenis Komposisi',
+    text: `Untuk suasana gambar alam yang santai, alami, dan tidak terlalu kaku, seniman sering memilih komposisi .... (asimetris).`,
+    fields: [{ label: 'Jenis komposisi:', accepted: ['asimetris', 'komposisi asimetris'] }],
+    explanation: `Komposisi <b>asimetris</b> sering dipilih untuk menciptakan kesan alami dan tidak kaku.`
+  },
+  {
+    num: 38, type: 'Isian', cognitive: 'L2', topic: 'Prinsip dasar Proporsi',
+    text: `Prinsip dasar proporsi berhubungan dengan ketepatan .... ukuran suatu benda agar tampak wajar (perbandingan).`,
+    fields: [{ label: 'Kata kunci proporsi:', accepted: ['perbandingan', 'ukuran'] }],
+    explanation: `Proporsi berkaitan dengan ketepatan <b>perbandingan</b> ukuran antarbagian objek.`
+  },
+  {
+    num: 39, type: 'Isian', cognitive: 'L3', topic: 'Menentukan Proporsi Objek',
+    text: `Cara mudah menentukan proporsi saat menggambar cangkir dan piring tatakan adalah membandingkan .... tinggi dan lebar masing-masing bagian (ukuran / perbandingan).`,
+    fields: [{ label: 'Yang dibandingkan:', accepted: ['ukuran', 'perbandingan'] }],
+    explanation: `Membandingkan <b>ukuran</b> (perbandingan) tinggi dan lebar bagian objek membantu menjaga proporsi.`
+  },
+  {
+    num: 40, type: 'Isian', cognitive: 'L2', topic: 'menggambar objek dengan proporsi dan komposisi',
+    text: `Tujuan menata posisi objek pada bidang gambar dua dimensi adalah menciptakan .... visual yang baik (keseimbangan / komposisi).`,
+    fields: [{ label: 'Tujuan penataan:', accepted: ['keseimbangan', 'komposisi', 'keselarasan', 'keharmonisan'] }],
+    explanation: `Menata posisi objek bertujuan mencapai <b>keseimbangan / komposisi</b> visual yang baik.`
+  },
+
+  // ==================== URAIAN (NO. 41 - 45) ====================
+  {
+    num: 41, type: 'Uraian', cognitive: 'L3', topic: 'Unsur Warna',
+    text: `Sebutkan <b>2 warna dasar (primer)</b> dan tuliskan <b>warna baru</b> yang dihasilkan jika keduanya dicampurkan!`,
+    fields: [
+      { label: '1. Dua warna primer yang dicampur (contoh: merah dan kuning / biru dan kuning):', keywords: ['merah', 'kuning', 'biru'] },
+      { label: '2. Warna baru yang dihasilkan (contoh: jingga / hijau / ungu):', keywords: ['jingga', 'oranye', 'hijau', 'ungu'] }
+    ],
+    explanation: `Contoh: Merah + Kuning menghasilkan <b>jingga (oranye)</b>; Kuning + Biru menghasilkan <b>hijau</b>; Merah + Biru menghasilkan <b>ungu</b>.`
+  },
+  {
+    num: 42, type: 'Uraian', cognitive: 'L1', topic: 'Prinsip Ritme',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="250" height="96" viewBox="0 0 250 96">
+          <text x="62" y="20" font-size="10" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Susunan A (Pagar)</text>
+          <rect x="26" y="28" width="12" height="44" fill="#a16207"/>
+          <rect x="46" y="28" width="12" height="44" fill="#a16207"/>
+          <rect x="66" y="28" width="12" height="44" fill="#a16207"/>
+          <rect x="86" y="28" width="12" height="44" fill="#a16207"/>
+
+          <text x="186" y="20" font-size="10" font-weight="bold" text-anchor="middle" fill="#059669">Susunan B (Daun)</text>
+          <circle cx="152" cy="50" r="7" fill="#22c55e"/>
+          <circle cx="174" cy="50" r="10" fill="#22c55e"/>
+          <circle cx="200" cy="50" r="13" fill="#22c55e"/>
+        </svg>
+      </div>`,
+    text: `Bandingkan Susunan A dan Susunan B pada gambar di atas! Jelaskan pola ritme yang terlihat pada keduanya!`,
+    fields: [
+      { label: '1. Pola ritme pada Susunan A (pengulangan bentuk berjarak sama):', keywords: ['sama', 'berulang', 'tetap', 'sejajar', 'jarak', 'ritme'] },
+      { label: '2. Perbedaan/pola pada Susunan B (ukuran membesar bertahap):', keywords: ['besar', 'membesar', 'bertahap', 'berbeda', 'ritme', 'progresif'] }
+    ],
+    explanation: `Susunan A menunjukkan pengulangan tiang yang seragam/berjarak teratur, sedangkan Susunan B menunjukkan perubahan ukuran yang membesar bertahap.`
+  },
+  {
+    num: 43, type: 'Uraian', cognitive: 'L2', topic: 'Langkah Menggambar Ritme',
+    text: `Tuliskan <b>2 langkah penting</b> saat menggambar dengan menerapkan prinsip ritme!`,
+    fields: [
+      { label: '1. Langkah pertama (menentukan unsur/pola atau membuat sketsa):', keywords: ['sketsa', 'pola', 'menentukan', 'unsur', 'bentuk', 'awal'] },
+      { label: '2. Langkah lanjutan (mengulang pola secara teratur / mewarnai dan merapikan):', keywords: ['ulang', 'mengulang', 'teratur', 'warna', 'mewarnai', 'rapi'] }
+    ],
+    explanation: `1. Menentukan unsur/pola dan membuat sketsa awal.<br>2. Mengulang pola secara teratur lalu merapikan serta mewarnainya.`
+  },
+  {
+    num: 44, type: 'Uraian', cognitive: 'L2', topic: 'Proporsi & Komposisi',
+    reading: `<b>Cerita:</b><br>
+      Dina ingin menggambar meja belajar, lampu meja, dan buku tulis di atas kertas gambar agar terlihat seimbang dan wajar ukurannya.`,
+    text: `Jelaskan bagaimana Dina menerapkan <b>proporsi</b> dan <b>komposisi</b> berdasarkan cerita tersebut!`,
+    fields: [
+      { label: '1. Penerapan proporsi (perbandingan ukuran meja, lampu, dan buku):', keywords: ['ukuran', 'perbandingan', 'wajar', 'sesuai', 'proporsi', 'kecil', 'besar'] },
+      { label: '2. Penerapan komposisi (penataan/keseimbangan letak di bidang gambar):', keywords: ['letak', 'posisi', 'seimbang', 'tata', 'komposisi', 'rapi'] }
+    ],
+    explanation: `1. <b>Proporsi:</b> Menyesuaikan ukuran lampu meja dan buku agar wajar terhadap meja.<br>2. <b>Komposisi:</b> Menata posisi benda pada bidang gambar agar seimbang dan tidak menumpuk.`
+  },
+  {
+    num: 45, type: 'Uraian', cognitive: 'L2', topic: 'Penerapan Proporsi dan Komposisi',
+    text: `Kamu diminta menggambar suasana halaman rumah/sekolah. Sebutkan <b>2 hal</b> yang kamu perhatikan agar gambar terlihat bagus dari segi proporsi dan komposisi!`,
+    fields: [
+      { label: '1. Hal yang diperhatikan terkait ukuran/proporsi objek:', keywords: ['ukuran', 'perbandingan', 'pohon', 'rumah', 'wajar', 'sesuai'] },
+      { label: '2. Hal yang diperhatikan terkait tata letak/komposisi:', keywords: ['letak', 'posisi', 'seimbang', 'ruang', 'komposisi', 'warna'] }
+    ],
+    explanation: `1. Memperhatikan perbandingan ukuran objek (misalnya pohon, tanaman, dan bangunan).<br>2. Mengatur tata letak objek agar seimbang dan memiliki ruang yang pas pada bidang gambar.`
+  }
+];
+
+let state = {
+  nama: '',
+  kelas: '',
+  currentIdx: 0,
+  answers: {},
+  evaluated: {},
+  timeLeft: 120 * 60, // 120 menit = 7200 detik
+  timerId: null
+};
+
+function startQuiz() {
+  const nama = document.getElementById('input-nama').value.trim();
+  const kelas = document.getElementById('input-kelas').value.trim();
+  if (!nama || !kelas) {
+    document.getElementById('start-error').style.display = 'block';
+    return;
+  }
+  state.nama = nama;
+  state.kelas = kelas;
+  document.getElementById('screen-start').classList.add('hidden');
+  document.getElementById('screen-exam').classList.remove('hidden');
+  document.getElementById('bottom-nav').classList.remove('hidden');
+  document.getElementById('disp-student').textContent = `${nama} • Kelas ${kelas}`;
+  buildMap();
+  renderQuestion();
+  startTimer();
+}
+
+function startTimer() {
+  updateTimerUI();
+  state.timerId = setInterval(() => {
+    state.timeLeft--;
+    updateTimerUI();
+    if (state.timeLeft <= 0) {
+      clearInterval(state.timerId);
+      submitQuiz();
+    }
+  }, 1000);
+}
+
+function updateTimerUI() {
+  const h = Math.floor(state.timeLeft / 3600);
+  const m = Math.floor((state.timeLeft % 3600) / 60);
+  const s = state.timeLeft % 60;
+  const el = document.getElementById('timer-display');
+  el.textContent = `⏱️ ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  if (state.timeLeft <= 300) el.classList.add('urgent');
+}
+
+function buildMap() {
+  const grid = document.getElementById('map-grid');
+  grid.innerHTML = questions.map((q, idx) => {
+    let cls = 'map-btn';
+    if (idx === state.currentIdx) cls += ' active';
+    if (state.evaluated[idx] === true) cls += ' answered-correct';
+    else if (state.evaluated[idx] === false) cls += ' answered-wrong';
+    return `<button class="${cls}" onclick="goToQuestion(${idx})">${q.num}</button>`;
+  }).join('');
+  const answeredCount = Object.keys(state.evaluated).length;
+  document.getElementById('disp-progress').textContent = `Terjawab: ${answeredCount} / ${questions.length}`;
+}
+
+function toggleMap() {
+  document.getElementById('question-map-card').classList.toggle('hidden');
+}
+
+function goToQuestion(idx) {
+  state.currentIdx = idx;
+  renderQuestion();
+  buildMap();
+}
+
+function prevQuestion() {
+  if (state.currentIdx > 0) goToQuestion(state.currentIdx - 1);
+}
+
+function nextQuestion() {
+  if (state.currentIdx < questions.length - 1) goToQuestion(state.currentIdx + 1);
+}
+
+function renderTableHTML(tableData) {
+  if (!tableData) return '';
+  const ths = tableData.headers.map(h => `<th>${h}</th>`).join('');
+  const trs = tableData.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
+  return `<table class="q-table"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table>`;
+}
+
+function renderQuestion() {
+  const idx = state.currentIdx;
+  const q = questions[idx];
+  const card = document.getElementById('question-card');
+  const isEvaluated = idx in state.evaluated;
+  const isCorrect = state.evaluated[idx];
+
+  const typeLabel = q.type === 'PG' ? 'Pilihan Ganda' :
+                    q.type === 'Isian' ? 'Isian Singkat' : 'Uraian';
+
+  let bodyHTML = `
+    <div class="q-header">
+      <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+        <span class="q-num-badge">Soal No. ${q.num}</span>
+        <span class="q-type-badge">${typeLabel}</span>
+      </div>
+      <span class="q-cog-badge">${q.topic} • ${q.cognitive}</span>
+    </div>
+  `;
+
+  if (q.reading) bodyHTML += `<div class="reading-box">${q.reading}</div>`;
+  if (q.stimulus) bodyHTML += q.stimulus;
+  if (q.tableData) bodyHTML += renderTableHTML(q.tableData);
+
+  bodyHTML += `<div class="q-text">${q.text}</div>`;
+
+  if (q.type === 'PG') {
+    const letters = ['A', 'B', 'C', 'D'];
+    const userAns = state.answers[idx];
+    bodyHTML += `<div class="options-list">`;
+    q.options.forEach((opt, oIdx) => {
+      let cls = 'option-item';
+      if (userAns === oIdx) cls += ' selected';
+      if (isEvaluated) {
+        if (oIdx === q.answer) cls += ' correct-opt';
+        else if (userAns === oIdx && oIdx !== q.answer) cls += ' wrong-opt';
+      }
+      bodyHTML += `
+        <div class="${cls}" onclick="selectPG(${idx}, ${oIdx})">
+          <div class="opt-marker">${letters[oIdx]}</div>
+          <div class="opt-label-text">${opt}</div>
+        </div>`;
+    });
+    bodyHTML += `</div>`;
+  } else {
+    const savedVals = state.answers[idx] || q.fields.map(() => '');
+    bodyHTML += `<div class="input-boxes-wrap">`;
+    q.fields.forEach((f, fIdx) => {
+      const inpId = `inp-${idx}-${fIdx}`;
+      if (q.type === 'Uraian') {
+        bodyHTML += `
+          <div class="sub-input-group">
+            <label class="sub-input-label" for="${inpId}">${f.label}</label>
+            <textarea id="${inpId}" class="answer-textarea"
+                      oninput="saveTextInput(${idx}, ${fIdx}, this.value)"
+                      placeholder="Tuliskan jawabanmu di sini...">${savedVals[fIdx] || ''}</textarea>
+          </div>`;
+      } else {
+        bodyHTML += `
+          <div class="sub-input-group">
+            <label class="sub-input-label" for="${inpId}">${f.label}</label>
+            <input type="text" id="${inpId}" class="answer-input" value="${savedVals[fIdx] || ''}"
+                   oninput="saveTextInput(${idx}, ${fIdx}, this.value)"
+                   placeholder="Ketik jawaban singkat di sini...">
+          </div>`;
+      }
+    });
+    bodyHTML += `</div>`;
+    bodyHTML += `<button class="btn btn-success" style="margin-top:12px; width:100%;" onclick="checkTextAnswer(${idx})">✔️ Periksa Jawaban</button>`;
+  }
+
+  if (isEvaluated) {
+    bodyHTML += `
+      <div class="feedback-box ${isCorrect ? 'feedback-correct' : 'feedback-wrong'}">
+        <div class="feedback-title">${isCorrect ? '✅ JAWABAN BENAR' : '❌ JAWABAN SALAH'}</div>
+        <div class="feedback-exp"><strong>Pembahasan:</strong><br>${q.explanation}</div>
+      </div>`;
+  }
+
+  card.innerHTML = bodyHTML;
+  document.getElementById('btn-prev').disabled = idx === 0;
+  document.getElementById('btn-prev').style.opacity = idx === 0 ? '0.5' : '1';
+  document.getElementById('btn-next').disabled = idx === questions.length - 1;
+  document.getElementById('btn-next').style.opacity = idx === questions.length - 1 ? '0.5' : '1';
+}
+
+function selectPG(qIdx, oIdx) {
+  state.answers[qIdx] = oIdx;
+  const isCorrect = oIdx === questions[qIdx].answer;
+  state.evaluated[qIdx] = isCorrect;
+  playSound(isCorrect);
+  renderQuestion();
+  buildMap();
+}
+
+function saveTextInput(qIdx, fIdx, val) {
+  if (!state.answers[qIdx]) state.answers[qIdx] = questions[qIdx].fields.map(() => '');
+  state.answers[qIdx][fIdx] = val;
+}
+
+function normalizeStr(s) {
+  return String(s || '').toLowerCase().trim().replace(/[.!?,"'()]/g, '').replace(/\s+/g, ' ');
+}
+
+function checkTextAnswer(qIdx) {
+  const q = questions[qIdx];
+  const vals = state.answers[qIdx] || [];
+  if (vals.some(v => !v || !v.trim())) {
+    alert('Harap lengkapi semua kotak jawaban terlebih dahulu!');
+    return;
+  }
+
+  const normalizedVals = vals.map(v => normalizeStr(v));
+  if (q.fields.length > 1 && [41, 42, 43, 44, 45].includes(q.num)) {
+    const uniqueVals = new Set(normalizedVals);
+    if (uniqueVals.size < q.fields.length) {
+      state.evaluated[qIdx] = false;
+      playSound(false);
+      renderQuestion();
+      buildMap();
+      return;
+    }
+  }
+
+  const isCorrect = q.fields.every((f, i) => {
+    const userVal = normalizedVals[i];
+    if (f.accepted) {
+      return f.accepted.some(acc => normalizeStr(acc) === userVal);
+    } else if (f.keywords) {
+      return userVal.length >= 2 && f.keywords.some(kw => userVal.includes(kw.toLowerCase()));
+    }
+    return false;
+  });
+
+  state.evaluated[qIdx] = isCorrect;
+  playSound(isCorrect);
+  renderQuestion();
+  buildMap();
+}
+
+function openConfirmModal() {
+  const answered = Object.keys(state.evaluated).length;
+  const remaining = questions.length - answered;
+  document.getElementById('modal-unanswered-info').textContent =
+    remaining > 0 ? `Masih ada ${remaining} soal yang belum diperiksa/dijawab.` : `Semua ${questions.length} soal sudah dikerjakan dengan baik!`;
+  document.getElementById('confirm-modal').classList.add('show');
+}
+
+function closeConfirmModal() {
+  document.getElementById('confirm-modal').classList.remove('show');
+}
+
+function escapeHTML(str) {
+  return String(str || '').replace(/[&<>"']/g, m => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[m]));
+}
+
+function formatDuration(secondsUsed) {
+  const h = Math.floor(secondsUsed / 3600);
+  const m = Math.floor((secondsUsed % 3600) / 60);
+  const s = secondsUsed % 60;
+  const parts = [];
+  if (h > 0) parts.push(`${h} jam`);
+  if (m > 0) parts.push(`${m} menit`);
+  parts.push(`${s} detik`);
+  return parts.join(' ');
+}
+
+function renderFullReviewContent() {
+  const cont = document.getElementById('full-review-container');
+  const letters = ['A', 'B', 'C', 'D'];
+  cont.innerHTML = `<h3 style="color:#1d4ed8; margin-bottom:12px;">Lembar Hasil Kerja & Pembahasan Lengkap (${questions.length} Soal)</h3>` +
+    questions.map((q, idx) => {
+      const ok = state.evaluated[idx] === true;
+      let studentAnswerHTML = '';
+
+      if (q.type === 'PG') {
+        const uIdx = state.answers[idx];
+        const uText = (uIdx !== undefined && uIdx !== null)
+          ? `<strong>${letters[uIdx]}.</strong> ${q.options[uIdx]}`
+          : `<em style="color:#64748b;">(Tidak dijawab)</em>`;
+        const kText = `<strong>${letters[q.answer]}.</strong> ${q.options[q.answer]}`;
+        studentAnswerHTML = `
+          <div style="font-size:0.9rem; background:#ffffff; padding:8px 11px; border-radius:10px; border:1px solid #cbd5e1; margin-bottom:6px;">
+            <div><strong>Jawaban Anak:</strong> ${uText}</div>
+            <div style="margin-top:3px; color:#065f46;"><strong>Kunci Jawaban:</strong> ${kText}</div>
+          </div>`;
+      } else {
+        const uVals = state.answers[idx] || [];
+        const itemsHTML = q.fields.map((f, fIdx) => {
+          const rawVal = (uVals[fIdx] || '').trim();
+          const dispVal = rawVal ? escapeHTML(rawVal) : '<em style="color:#64748b;">(Kosong / tidak diisi)</em>';
+          return `<li style="margin-left:18px; margin-top:2px;"><strong>${f.label}</strong> ${dispVal}</li>`;
+        }).join('');
+        studentAnswerHTML = `
+          <div style="font-size:0.9rem; background:#ffffff; padding:8px 11px; border-radius:10px; border:1px solid #cbd5e1; margin-bottom:6px;">
+            <strong>Jawaban Anak:</strong>
+            <ul style="margin-top:2px;">${itemsHTML}</ul>
+          </div>`;
+      }
+
+      return `
+        <div class="review-item-card" style="border:2px solid ${ok ? '#6ee7b7' : '#fca5a5'}; background:${ok ? '#f0fdf4' : '#fef2f2'}; border-radius:14px; padding:12px; margin-bottom:12px;">
+          <div style="font-weight:800; color:${ok ? '#065f46' : '#991b1b'}; margin-bottom:4px;">
+            No. ${q.num} (${q.type} • ${q.topic} • ${q.cognitive}) — ${ok ? '✅ BENAR' : '❌ SALAH / BELUM DIJAWAB'}
+          </div>
+          ${q.reading ? `<div class="reading-box" style="margin-top:6px;">${q.reading}</div>` : ''}
+          ${q.stimulus ? `<div style="margin-top:6px;">${q.stimulus}</div>` : ''}
+          ${q.tableData ? renderTableHTML(q.tableData) : ''}
+          <div style="font-size:0.95rem; font-weight:600; margin:6px 0;">${q.text}</div>
+          ${studentAnswerHTML}
+          <div style="font-size:0.9rem; background:#fff; padding:9px 11px; border-radius:10px; border:1px solid #e2e8f0;">
+            <strong>Kunci & Pembahasan:</strong><br>${q.explanation}
+          </div>
+        </div>`;
+    }).join('');
+}
+
+function submitQuiz() {
+  closeConfirmModal();
+  if (state.timerId) clearInterval(state.timerId);
+
+  let correctCount = 0;
+  questions.forEach((q, idx) => {
+    if (state.evaluated[idx] === true) correctCount++;
+  });
+  const wrongCount = questions.length - correctCount;
+  const score = Math.round((correctCount / questions.length) * 100);
+
+  const now = new Date();
+  const dateStr = now.toLocaleDateString('id-ID', {
+    day: '2-digit', month: 'long', year: 'numeric'
+  }) + ' ' + now.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }) + ' WIB';
+  const durationStr = formatDuration((120 * 60) - state.timeLeft);
+
+  document.getElementById('screen-exam').classList.add('hidden');
+  document.getElementById('bottom-nav').classList.add('hidden');
+  document.getElementById('screen-result').classList.remove('hidden');
+
+  document.getElementById('res-identity').textContent = `${state.nama} • Kelas ${state.kelas}`;
+  document.getElementById('res-score').textContent = score;
+  document.getElementById('res-correct').textContent = correctCount;
+  document.getElementById('res-wrong').textContent = wrongCount;
+
+  document.getElementById('print-nama').textContent = `: ${state.nama}`;
+  document.getElementById('print-kelas').textContent = `: ${state.kelas}`;
+  document.getElementById('print-tanggal').textContent = `: ${dateStr}`;
+  document.getElementById('print-durasi').textContent = `: ${durationStr}`;
+
+  renderFullReviewContent();
+}
+
+function toggleFullReview() {
+  const cont = document.getElementById('full-review-container');
+  if (!cont.innerHTML) renderFullReviewContent();
+  cont.classList.toggle('hidden');
+}
+
+function printResultPDF() {
+  const cont = document.getElementById('full-review-container');
+  if (!cont.innerHTML) renderFullReviewContent();
+  cont.classList.remove('hidden');
+
+  const originalTitle = document.title;
+  const safeName = state.nama.replace(/[^a-zA-Z0-9_-]+/g, '_');
+  document.title = `Hasil_ASAS1_Seni_Rupa_KelasV_${safeName}`;
+
+  setTimeout(() => {
+    window.print();
+    document.title = originalTitle;
+  }, 150);
+}
+</script>
+</body>
+</html>
